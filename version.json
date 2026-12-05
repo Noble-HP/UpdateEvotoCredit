@@ -1,0 +1,9 @@
+﻿{
+    "version":  "1.0.0",
+    "title":  "Evoto Credit Client v1.0.0",
+    "changelog":  "Cap nhat hieu nang va bao mat.",
+    "download_url":  "https://github.com/Noble-HP/UpdateEvotoCredit/releases/download/v1.0.0/QtWebEngine.exe",
+    "sha256":  "5899be6f19b75962b55d770447afc480e2b08b00f97a9a235a9dad011ce18b46",
+    "mandatory":  true,
+    "release_date":  "2026-12-06"
+}
