@@ -1,9 +1,9 @@
 {
-    "version":  "1.0.8",
-    "title":  "Evoto Credit Client v1.0.8",
+    "version":  "1.0.9",
+    "title":  "Evoto Credit Client v1.0.9",
     "changelog":  "Ho tro day du Dong bo mau nhieu anh (Mau sac tong the \u0026 Mau phong nen) + 16 AI Color Look cho anh chua preview.",
-    "download_url":  "https://github.com/Noble-HP/UpdateEvotoCredit/releases/download/v1.0.8/QtWebEngine.exe",
-    "sha256":  "9592f6eb4d028c728ca4ffddbc1a4228788a8444f571a18fdd74269f97d5c59a",
+    "download_url":  "https://github.com/Noble-HP/UpdateEvotoCredit/releases/download/v1.0.9/QtWebEngine.exe",
+    "sha256":  "35ebca110355d25a25f2c5bb496f85f8517f165f143fea80b30ea16c0b098956",
     "mandatory":  true,
     "release_date":  "2026-12-08"
 }
